@@ -1,4 +1,4 @@
-# Core
+# Core training stack (no matplotlib/jupyter: avoids native plot libs McAfee often false-flags)
 torch>=2.1.0
 transformers>=4.40.0
 datasets>=2.19.0
@@ -14,7 +14,3 @@ pyarrow>=14.0.0
 # Utilities
 tqdm>=4.66.0
 python-dotenv>=1.0.0
-
-# Notebooks (optional)
-jupyter>=1.0.0
-matplotlib>=3.7.0
